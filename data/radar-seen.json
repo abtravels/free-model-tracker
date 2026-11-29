@@ -534,6 +534,11 @@
       "name": "nejib1/Free-LLM",
       "at": "2026-11-27T13:59:51.193Z",
       "keyless": false
+    },
+    "gh:https://tokenhub-intl.tencentcloudmaas.com/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-11-29T13:33:33.259Z",
+      "keyless": false
     }
   },
   "models": {}
