@@ -619,6 +619,46 @@
       "name": "NPC-Worldwide/npcpy",
       "at": "2026-12-01T22:51:15.144Z",
       "keyless": false
+    },
+    "gh:https://api.notholy.com/v1": {
+      "name": "BaaRai/ARTEX",
+      "at": "2026-12-03T03:59:55.124Z",
+      "keyless": false
+    },
+    "gh:https://inference.trymorse.ai/v1": {
+      "name": "BaaRai/ARTEX",
+      "at": "2026-12-03T03:59:56.070Z",
+      "keyless": false
+    },
+    "gh:https://obscurify.ai/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-03T03:59:56.432Z",
+      "keyless": false
+    },
+    "gh:https://onomeo.com/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-03T03:59:56.583Z",
+      "keyless": false
+    },
+    "gh:https://router.eu.requesty.ai/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-03T03:59:58.866Z",
+      "keyless": false
+    },
+    "gh:https://api.teamorouter.com/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-03T03:59:59.457Z",
+      "keyless": false
+    },
+    "gh:https://api.trustedrouter.com/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-03T03:59:59.629Z",
+      "keyless": false
+    },
+    "gh:https://api.martllm.com/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-03T04:00:00.041Z",
+      "keyless": false
     }
   },
   "models": {}
