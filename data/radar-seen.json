@@ -659,6 +659,21 @@
       "name": "NPC-Worldwide/npcpy",
       "at": "2026-12-03T04:00:00.041Z",
       "keyless": false
+    },
+    "gh:https://uncensoredlabs.dev/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-04T05:21:52.657Z",
+      "keyless": false
+    },
+    "gh:https://api.kado.so/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-04T05:21:54.034Z",
+      "keyless": false
+    },
+    "gh:https://inference-api.worldrouter.ai/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-04T05:21:54.289Z",
+      "keyless": false
     }
   },
   "models": {}
