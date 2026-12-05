@@ -674,6 +674,51 @@
       "name": "NPC-Worldwide/npcpy",
       "at": "2026-12-04T05:21:54.289Z",
       "keyless": false
+    },
+    "uncensoredlabs": {
+      "name": "UncensoredLabs",
+      "at": "2026-12-05T13:29:19.647Z",
+      "keyless": false
+    },
+    "gh:https://docode.cc/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-05T13:29:31.885Z",
+      "keyless": false
+    },
+    "gh:https://redapi.vip/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-05T13:29:32.142Z",
+      "keyless": false
+    },
+    "gh:https://agentrouter.org/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-05T13:29:33.309Z",
+      "keyless": false
+    },
+    "gh:https://anyrouter.top/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-05T13:29:34.427Z",
+      "keyless": false
+    },
+    "gh:https://primerelay.online/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-05T13:29:34.584Z",
+      "keyless": false
+    },
+    "gh:https://wjapi.vip/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-05T13:29:34.828Z",
+      "keyless": false
+    },
+    "gh:https://claudeagent.com.cn/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-05T13:29:35.289Z",
+      "keyless": false
+    },
+    "gh:https://aimitlab.tech/v1": {
+      "name": "rinbayconra1977/mit-institute-free-ai-api",
+      "at": "2026-12-05T13:29:36.023Z",
+      "keyless": false
     }
   },
   "models": {}
