@@ -729,6 +729,16 @@
       "name": "tickernelz/opencode-mem",
       "at": "2026-12-06T13:42:55.311Z",
       "keyless": false
+    },
+    "aethercomputee": {
+      "name": "AetherComputee",
+      "at": "2026-12-07T15:43:21.141Z",
+      "keyless": false
+    },
+    "gh:https://api.impact-relay.com/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-07T15:43:32.092Z",
+      "keyless": false
     }
   },
   "models": {}
