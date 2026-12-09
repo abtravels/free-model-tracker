@@ -739,6 +739,21 @@
       "name": "NPC-Worldwide/npcpy",
       "at": "2026-12-07T15:43:32.092Z",
       "keyless": false
+    },
+    "gh:https://api.keyruo.com/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-09T18:02:18.710Z",
+      "keyless": false
+    },
+    "gh:https://api.bf16.ai/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-09T18:02:18.922Z",
+      "keyless": false
+    },
+    "gh:https://media.x.ai/v1": {
+      "name": "AVIDS2/memorix",
+      "at": "2026-12-09T18:02:19.005Z",
+      "keyless": false
     }
   },
   "models": {}
