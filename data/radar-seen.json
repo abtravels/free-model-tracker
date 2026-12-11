@@ -754,6 +754,21 @@
       "name": "AVIDS2/memorix",
       "at": "2026-12-09T18:02:19.005Z",
       "keyless": false
+    },
+    "gh:https://vaaya.ai/api/llm/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-11T21:04:19.784Z",
+      "keyless": false
+    },
+    "gh:https://infer.flow7.org/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-11T21:04:20.357Z",
+      "keyless": false
+    },
+    "gh:https://api.straitly.ai/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-11T21:04:20.889Z",
+      "keyless": false
     }
   },
   "models": {}
