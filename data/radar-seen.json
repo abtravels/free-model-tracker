@@ -769,6 +769,46 @@
       "name": "NPC-Worldwide/npcpy",
       "at": "2026-12-11T21:04:20.889Z",
       "keyless": false
+    },
+    "abliterator-ai": {
+      "name": "Abliterator.ai",
+      "at": "2026-12-12T19:50:41.673Z",
+      "keyless": false
+    },
+    "gh:https://api.inola.ai/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-12T19:50:52.338Z",
+      "keyless": false
+    },
+    "gh:https://api.360.cn/v1": {
+      "name": "guihuashaoxiang/FreeLLM-API-KeyHub",
+      "at": "2026-12-12T19:50:53.113Z",
+      "keyless": false
+    },
+    "gh:https://maas-api.unisound.com/v1": {
+      "name": "guihuashaoxiang/FreeLLM-API-KeyHub",
+      "at": "2026-12-12T19:50:53.766Z",
+      "keyless": false
+    },
+    "gh:https://opencsg.com/aigateway/v1": {
+      "name": "guihuashaoxiang/FreeLLM-API-KeyHub",
+      "at": "2026-12-12T19:50:55.516Z",
+      "keyless": false
+    },
+    "gh:https://api.atlara.ai/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-12T19:50:56.276Z",
+      "keyless": false
+    },
+    "gh:https://api.nodecode.ai/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-12T19:50:57.221Z",
+      "keyless": false
+    },
+    "gh:https://api.edenai.run/v3": {
+      "name": "jrswab/axe",
+      "at": "2026-12-12T19:50:59.267Z",
+      "keyless": false
     }
   },
   "models": {}
