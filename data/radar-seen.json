@@ -874,6 +874,11 @@
       "name": "NPC-Worldwide/npcpy",
       "at": "2026-12-16T00:33:09.601Z",
       "keyless": false
+    },
+    "gh:https://open.bohrium.com/openapi/model-gateway/v1": {
+      "name": "guihuashaoxiang/FreeLLM-API-KeyHub",
+      "at": "2026-12-16T15:29:05.916Z",
+      "keyless": false
     }
   },
   "models": {}
