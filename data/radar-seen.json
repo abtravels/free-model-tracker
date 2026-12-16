@@ -859,6 +859,21 @@
       "name": "NPC-Worldwide/npcpy",
       "at": "2026-12-14T21:11:23.096Z",
       "keyless": false
+    },
+    "gh:https://www.grexlabs.in/api/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-16T00:33:08.238Z",
+      "keyless": false
+    },
+    "gh:https://llm-gateway.openkylin.top/v1": {
+      "name": "guihuashaoxiang/FreeLLM-API-KeyHub",
+      "at": "2026-12-16T00:33:09.209Z",
+      "keyless": false
+    },
+    "gh:https://api.kunavo.com/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-16T00:33:09.601Z",
+      "keyless": false
     }
   },
   "models": {}
