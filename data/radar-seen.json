@@ -879,6 +879,16 @@
       "name": "guihuashaoxiang/FreeLLM-API-KeyHub",
       "at": "2026-12-16T15:29:05.916Z",
       "keyless": false
+    },
+    "gh:https://api.wuxiankeneng.top/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-19T10:09:45.246Z",
+      "keyless": false
+    },
+    "gh:https://maas-api.antdigital.com/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-19T10:09:46.906Z",
+      "keyless": false
     }
   },
   "models": {}
