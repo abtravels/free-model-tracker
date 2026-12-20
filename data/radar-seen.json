@@ -889,6 +889,16 @@
       "name": "panxunying/ai-coding-welfare",
       "at": "2026-12-19T10:09:46.906Z",
       "keyless": false
+    },
+    "vaaya": {
+      "name": "Vaaya",
+      "at": "2026-12-20T10:15:08.917Z",
+      "keyless": false
+    },
+    "gh:https://api.poixe.com/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-20T10:15:19.569Z",
+      "keyless": false
     }
   },
   "models": {}
