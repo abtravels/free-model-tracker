@@ -929,6 +929,26 @@
       "name": "dsd2077/CyberVerse",
       "at": "2026-12-23T11:39:38.740Z",
       "keyless": false
+    },
+    "oaklm": {
+      "name": "OakLM",
+      "at": "2026-12-24T11:42:00.886Z",
+      "keyless": false
+    },
+    "gh:https://models.mixlayer.ai/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-24T11:42:12.860Z",
+      "keyless": false
+    },
+    "gh:https://api.fluence.cloud/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-24T11:42:13.932Z",
+      "keyless": false
+    },
+    "gh:https://api.scrokroad.com/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-24T11:42:14.256Z",
+      "keyless": false
     }
   },
   "models": {}
