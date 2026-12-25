@@ -949,6 +949,21 @@
       "name": "NPC-Worldwide/npcpy",
       "at": "2026-12-24T11:42:14.256Z",
       "keyless": false
+    },
+    "nexroute": {
+      "name": "NexRoute",
+      "at": "2026-12-25T11:38:58.929Z",
+      "keyless": false
+    },
+    "inferall": {
+      "name": "InferAll",
+      "at": "2026-12-25T11:38:59.349Z",
+      "keyless": false
+    },
+    "gh:https://free.pirten.com/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-25T11:39:09.423Z",
+      "keyless": false
     }
   },
   "models": {}
