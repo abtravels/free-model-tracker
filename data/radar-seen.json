@@ -964,6 +964,26 @@
       "name": "panxunying/ai-coding-welfare",
       "at": "2026-12-25T11:39:09.423Z",
       "keyless": false
+    },
+    "supertoken": {
+      "name": "SuperToken",
+      "at": "2026-12-26T11:06:05.081Z",
+      "keyless": false
+    },
+    "gh:https://api.flopmesh.com/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-26T11:06:19.716Z",
+      "keyless": false
+    },
+    "gh:https://api.tensornet.app/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-26T11:06:20.109Z",
+      "keyless": false
+    },
+    "gh:https://api.scnet.cn/api/llm/v1": {
+      "name": "guihuashaoxiang/FreeLLM-API-KeyHub",
+      "at": "2026-12-26T11:06:21.621Z",
+      "keyless": false
     }
   },
   "models": {}
