@@ -984,6 +984,21 @@
       "name": "guihuashaoxiang/FreeLLM-API-KeyHub",
       "at": "2026-12-26T11:06:21.621Z",
       "keyless": false
+    },
+    "arka": {
+      "name": "Arka API",
+      "at": "2026-12-27T11:16:07.934Z",
+      "keyless": false
+    },
+    "gh:https://llmlux.com/v1": {
+      "name": "panxunying/ai-coding-welfare",
+      "at": "2026-12-27T11:16:17.422Z",
+      "keyless": false
+    },
+    "gh:https://droprouter.com/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-27T11:16:19.414Z",
+      "keyless": false
     }
   },
   "models": {}
