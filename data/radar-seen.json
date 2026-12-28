@@ -999,6 +999,51 @@
       "name": "nejib1/Free-LLM",
       "at": "2026-12-27T11:16:19.414Z",
       "keyless": false
+    },
+    "yingsuan": {
+      "name": "YingSuan AI",
+      "at": "2026-12-28T13:24:17.891Z",
+      "keyless": false
+    },
+    "gh:https://ai-gateway.edgeone.link/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-28T13:24:28.001Z",
+      "keyless": false
+    },
+    "gh:https://api.infercom.ai/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-28T13:24:28.892Z",
+      "keyless": false
+    },
+    "gh:https://api.liquid.ai/openai/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-28T13:24:29.011Z",
+      "keyless": false
+    },
+    "gh:https://api.clod.io/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-28T13:24:29.305Z",
+      "keyless": false
+    },
+    "gh:https://getheli.ru/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-28T13:24:29.973Z",
+      "keyless": false
+    },
+    "gh:https://api.publicai.co/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-28T13:24:30.795Z",
+      "keyless": false
+    },
+    "gh:https://api.coze.com/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-28T13:24:31.269Z",
+      "keyless": false
+    },
+    "gh:https://api.munito.ai/inference/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-28T13:24:31.845Z",
+      "keyless": false
     }
   },
   "models": {}
