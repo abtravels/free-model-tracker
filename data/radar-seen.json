@@ -1044,6 +1044,51 @@
       "name": "nejib1/Free-LLM",
       "at": "2026-12-28T13:24:31.845Z",
       "keyless": false
+    },
+    "abliteratedai": {
+      "name": "AbliteratedAI",
+      "at": "2026-12-29T12:48:23.472Z",
+      "keyless": false
+    },
+    "hackrouter": {
+      "name": "hackrouter",
+      "at": "2026-12-29T12:48:24.140Z",
+      "keyless": false
+    },
+    "inferaft": {
+      "name": "Inferaft",
+      "at": "2026-12-29T12:48:24.741Z",
+      "keyless": false
+    },
+    "heli": {
+      "name": "Heli",
+      "at": "2026-12-29T12:48:25.603Z",
+      "keyless": false
+    },
+    "gh:https://api.anubisrouter.com/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-29T12:48:35.621Z",
+      "keyless": false
+    },
+    "gh:https://router.flatkey.ai/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-29T12:48:36.009Z",
+      "keyless": false
+    },
+    "gh:https://api.haryai.com/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-29T12:48:36.682Z",
+      "keyless": false
+    },
+    "gh:https://loopling.ai/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-29T12:48:37.157Z",
+      "keyless": false
+    },
+    "gh:https://api.sidehop.com/v1": {
+      "name": "NPC-Worldwide/npcpy",
+      "at": "2026-12-29T12:48:37.687Z",
+      "keyless": false
     }
   },
   "models": {}
