@@ -1114,6 +1114,21 @@
       "name": "NPC-Worldwide/npcpy",
       "at": "2026-12-30T11:59:51.024Z",
       "keyless": false
+    },
+    "ai-horde": {
+      "name": "AI Horde",
+      "at": "2026-12-31T12:29:44.581Z",
+      "keyless": false
+    },
+    "gh:https://api.antirefusal.com/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-31T12:29:56.829Z",
+      "keyless": false
+    },
+    "gh:https://llm.trueopen.ai/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2026-12-31T12:29:57.436Z",
+      "keyless": false
     }
   },
   "models": {}
