@@ -1129,6 +1129,46 @@
       "name": "nejib1/Free-LLM",
       "at": "2026-12-31T12:29:57.436Z",
       "keyless": false
+    },
+    "gh:https://api.uncensoredai.click/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2027-01-01T12:57:21.308Z",
+      "keyless": false
+    },
+    "gh:https://api.prod.adaptionlabs.ai/api/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2027-01-01T12:57:21.564Z",
+      "keyless": false
+    },
+    "gh:https://api.moonshot.cn/v1": {
+      "name": "modelscope/FunClip",
+      "at": "2027-01-01T12:57:23.031Z",
+      "keyless": false
+    },
+    "gh:https://api.ainestracloud.com/v1": {
+      "name": "modelscope/FunClip",
+      "at": "2027-01-01T12:57:23.178Z",
+      "keyless": false
+    },
+    "gh:https://api.quicksilverpro.io/v1": {
+      "name": "modelscope/FunClip",
+      "at": "2027-01-01T12:57:23.460Z",
+      "keyless": false
+    },
+    "gh:https://api.gmi-serving.com/v1": {
+      "name": "modelscope/FunClip",
+      "at": "2027-01-01T12:57:23.552Z",
+      "keyless": false
+    },
+    "gh:https://atmorouter.dev/v1": {
+      "name": "modelscope/FunClip",
+      "at": "2027-01-01T12:57:24.991Z",
+      "keyless": false
+    },
+    "gh:https://api.gutsverse.com/v1": {
+      "name": "modelscope/FunClip",
+      "at": "2027-01-01T12:57:26.370Z",
+      "keyless": false
     }
   },
   "models": {}
