@@ -1169,6 +1169,21 @@
       "name": "modelscope/FunClip",
       "at": "2027-01-01T12:57:26.370Z",
       "keyless": false
+    },
+    "gh:https://aiapi.network/v1": {
+      "name": "nejib1/Free-LLM",
+      "at": "2027-01-02T11:37:13.493Z",
+      "keyless": false
+    },
+    "gh:https://api.llmhub.com.cn/v1": {
+      "name": "modelscope/FunClip",
+      "at": "2027-01-02T11:37:14.131Z",
+      "keyless": false
+    },
+    "gh:https://api.aiapi.network/v1": {
+      "name": "modelscope/FunClip",
+      "at": "2027-01-02T11:37:14.742Z",
+      "keyless": false
     }
   },
   "models": {}
